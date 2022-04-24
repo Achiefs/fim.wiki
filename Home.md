@@ -1,1 +1,5 @@
-Welcome to the fim wiki!
+Welcome to the File integrity monitoring wiki!
+
+## Table of contents
+
+- [[Configure File Integrity Monitoring software]]
