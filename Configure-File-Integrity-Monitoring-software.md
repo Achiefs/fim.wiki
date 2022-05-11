@@ -32,6 +32,7 @@ We will describe each field and sub-field:
   - `file`, [Path/String] where the events will be stored.
   - `endpoint`, [Section] to define network parameters. 
     - `address`, [String] that defines the IP/DNS of indexer software [ElasticSearch/OpenSearch].
+    - `insecure`, [Boolean] set the trust of HTTPS self signed certificates at the endpoint.
     - `credentials`, [Section] that defines the credentials to access to the endpoint. 
       - `user`, [String] that defines username of indexer software.
       - `password`, [String] that defines password of indexer software.
