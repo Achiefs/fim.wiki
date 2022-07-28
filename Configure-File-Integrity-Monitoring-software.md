@@ -6,6 +6,7 @@ events:
   file: C:\ProgramData\fim\events.json
   endpoint:
     address: "https://10.0.0.227:9200"
+    insecure: true
     credentials:
       user: "admin"
       password: "admin"
