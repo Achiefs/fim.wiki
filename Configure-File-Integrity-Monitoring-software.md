@@ -1,6 +1,6 @@
 To customize your installation and monitor custom folders, you may want to edit the `config.yml` file. Such file is pretty straightforward below you have an example configuration:
 ```
-nodename: "FIM"
+node: "FIM"
 events:
   destination: both
   file: C:\ProgramData\fim\events.json
@@ -27,7 +27,7 @@ log:
 ```
 
 We will describe each field and sub-field:
-- `nodename`, [String] to define host/app custom name.
+- `node`, [String] to define host/app custom name.
 - `events`, [Section] to handle file system events output.
   - `destination`, [String] that defines the destination of the events, options [file, network, both], default 'file'.
   - `file`, [Path/String] where the events will be stored.
