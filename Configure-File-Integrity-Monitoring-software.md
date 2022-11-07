@@ -49,7 +49,8 @@ We will describe each field and sub-field:
     - `labels`, [Array] that allows to define custom labels on each event produced in the defined directory.
 - `audit`, [Section] that keeps a list of files/directories. Add as many lines as you require. This section will use audit daemon engine with enhanced information.
   - `path`, [Path/String] That defines the directory or file to monitor, it's recursive.
-  - `labels`, [Array] that allows to define custom labels on each event produced in the defined directory.
+    - `ignore`, [List/Array] that allows you to ignore files that match the given string inside its name. Available formats Array or List.
+    - `labels`, [Array] that allows to define custom labels on each event produced in the defined directory.
 - `log`, [Section] keeps configuration of software logging output
   - `file`, [Path/String] to the output logs.
   - `level`, [String] level of verbosity, currently supported [debug, info, error, warning].
